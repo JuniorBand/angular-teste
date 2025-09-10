@@ -9,5 +9,9 @@ import { SecondaryButtonComponent } from '../../_components/secondary-button/sec
   styleUrl: './certificado.component.css'
 })
 export class CertificadoComponent {
+voltar() {
+  //this.router.navigate(['../']); // Ou o caminho desejado
+  throw new Error('Method not implemented.');
+}
 
 }
