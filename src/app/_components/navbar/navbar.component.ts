@@ -1,14 +1,19 @@
 import { Component, OnInit } from '@angular/core';
+import { Router, RouterLink } from '@angular/router';
 
 @Component({
-  selector: 'app-navbar',
-  standalone: true,
-  imports: [],
-  templateUrl: './navbar.component.html',
-  styleUrl: './navbar.component.css'
+    selector: 'app-navbar',
+    imports: [RouterLink],
+    templateUrl: './navbar.component.html',
+    styleUrl: './navbar.component.css'
 })
-export class NavbarComponent implements OnInit {
-  ngOnInit(): void {
-    console.log('Componente Navbar carregado');
+export class NavbarComponent {
+
+    constructor(public router: Router) {}
+
+  nightMode: boolean = false;
+
+  toggleNight() {
+    this.nightMode = !this.nightMode;
   }
-}
+  }

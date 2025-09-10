@@ -10,22 +10,23 @@
     height: 40px;
 }
 
-.active {
-    color: #3B5AC2;
-}
-
 .nav-link {
     padding: 6px !important;
 }
 
 .nav-link.active {
-    color: #3B5AC2 !important;
     font-weight: 600;
+    color: #3B5AC2 !important;
+}
+
+.active {
+    color: #3B5AC2 !important;
 }
 
 .nav-item {
     cursor: pointer;
     margin-left: 18px !important;
+    color: black;
 }
 
 .navbar-nav .nav-item {
@@ -33,8 +34,18 @@
     white-space: nowrap;
 }
 
-
-
 .nav-item i {
     font-size: 20px;
+}
+
+.night-btn i {
+    cursor: pointer;
+    border: 0.5px solid #000000;
+    border-radius: 20px;
+    padding: 8px;
+    /* transition: background 2s; */
+}
+
+.navbar.night {
+    background: linear-gradient(180deg, #b06be2 0%, #8b10d7 100%);
 }

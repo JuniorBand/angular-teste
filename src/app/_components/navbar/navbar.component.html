@@ -1,4 +1,4 @@
-<nav class="navbar navbar-expand-lg">
+<nav class="navbar navbar-expand-lg" [class.night]="nightMode">
     <div class="container-fluid">
         <a class="navbar-logo">
             <img src="assets/navbar/logo.svg" alt="Logo">
@@ -6,14 +6,26 @@
     </div>
     <div class="collapse navbar-collapse justify-content-end">
         <ul class="navbar-nav">
-            <li class="nav-item d-flex align-items-center">
-                <i class="ph ph-medal active"></i>
-                <a class="nav-link active">Lista de certificados</a>
+            <li class="nav-item d-flex align-items-center"
+            [class.active]="router.url === '/'" routerLink="/">
+                <i class="ph ph-medal"></i>
+                <a class="nav-link" 
+                [class.active]="router.url === '/'">
+                    Lista de certificados
+                </a>
             </li>
-            <li class="nav-item d-flex align-items-center ms-3">
+            <li class="nav-item d-flex align-items-center ms-3" 
+            [class.active]="router.url === '/certificados/novo'" 
+            routerLink="/certificados/novo">
                 <i class="ph ph-circles-three-plus"></i>
-                <a class="nav-link">Gerar certificado</a>
+                <a class="nav-link" 
+                [class.active]="router.url === '/certificados/novo'">
+                    Gerar certificado
+                </a>
             </li>
+            <div class="night-btn d-flex align-items-center ms-3" (click)="toggleNight()">
+                <i class="ph ph-moon-stars"></i>
+            </div>
         </ul>
     </div>
 </nav>

@@ -6,6 +6,25 @@ body {
     padding: 0;
 }
 
+body.night-mode {
+    background-color: #121212;
+    color: #FFFFFF;
+}
+
+
+/* Exemplo para títulos e subtítulos */
+body.night-mode .custom-title {
+    color: #FFFFFF;
+}
+body.night-mode .custom-subtitle {
+    color: #B0B0B0;
+}
+
+/* Exemplo para outros containers */
+body.night-mode .algum-container {
+    background-color: #232323;
+}
+
 .custom-title {
     font-weight: 700;
     font-size: 24px;
